@@ -1,12 +1,11 @@
-- 👋 Hi, I’m @Cthiago83
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+👋 Olá, eu sou o Thiago
 
-<!---
-Cthiago83/Cthiago83 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+📍 Brasília-DF, Brasil
+
+🚚 Trabalho com logística há mais de 10 anos, com operações de armazém e coordenação
+
+🌱 Estudando Python e tecnologia
+
+⚽ Tricolor de coração, torcedor do São Paulo FC
+
+🎮 Gosto de games, tecnologia e inteligência artificial

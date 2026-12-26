@@ -2,9 +2,19 @@
 
 📍 Brasília-DF, Brasil
 
-🚚 Trabalho com logística há mais de 10 anos, com operações de armazém e coordenação
+🚚 Trabalho com logística há mais de 10 anos, com operações de armazém, conferência de manifestos de carga e coordenação
 
-🌱 Estudando Python e tecnologia
+🌱 Estudando Python e tecnologia, um passo de cada vez
+
+## 🔨 O que estou construindo
+
+- 🐍 [Estudos_Python](https://github.com/Cthiago83/Estudos_Python) — meu roteiro de Python: exercícios e 5 projetos práticos, incluindo um assistente de perguntas com LangChain + Gemini
+- 📦 Painéis de acompanhamento de entregas em HTML/CSS/JavaScript, nascidos de problemas reais do meu trabalho com logística
+- 🤖 Experimentos com inteligência artificial aplicada a tarefas do dia a dia
+
+## 🛠️ Tecnologias que uso
+
+Python · HTML · CSS · JavaScript · Git · GitHub
 
 ⚽ Tricolor de coração, torcedor do São Paulo FC
 
